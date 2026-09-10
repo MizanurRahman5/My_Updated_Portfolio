@@ -55,9 +55,9 @@ function Nav() {
               src={
                 darkMode
                   ? "https://i.postimg.cc/LsF8N6sn/j-1.png"
-                  : "https://i.postimg.cc/Pqn52rqL/j.png"
+                  : "https://i.postimg.cc/LsF8N6sn/j-1.png"
               }
-              alt="Logo"
+              
               className="h-28 w-auto"
             />
           </a>

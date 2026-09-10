@@ -125,7 +125,7 @@ const Particles = () => {
     <section
       className="relative w-full h-screen overflow-hidden flex items-center"
       style={{
-        background: "linear-gradient(135deg, #000 0%, #001d3d 100%)",
+        background: "linear-gradient(135deg, #000000 70%, #002b5b 100%)",
       }}
     >
       {/* Canvas Background */}
@@ -145,7 +145,7 @@ const Particles = () => {
       transition={{ duration: 1 }}
       className="text-7xl font-bold mb-4"
     >
-      Hi, I’m <span className="text-blue-600">Mizanur Rahma</span>
+      Hi, I’m <span className="text-blue-600">Mizanur <br/>Rahma</span>
     </motion.h1>
 
     <motion.h2
@@ -190,12 +190,22 @@ const Particles = () => {
   {/* Blue Background Behind Icon */}
   <div className="absolute w-96 h-96 bg-blue-600 rounded-full opacity-40 blur-3xl"></div>
 
-  <dotlottie-wc
+
+    <motion.img
+    src="https://i.postimg.cc/mkDD77MF/portfolio-image.png"
+    alt="Mizanur Rahman"
+    initial={{ opacity: 0, scale: 0.8 }}
+    animate={{ opacity: 1, scale: 1 }}
+    transition={{ delay: 0.5, duration: 1 }}
+    className="relative z-10 w-[600px] h-[600px] object-cover rounded-full border-1 border-blue-400 shadow-2xl"
+  />
+
+  {/* <dotlottie-wc
     src="https://lottie.host/416a162f-2cb5-4cd7-9ae6-6fb4e4f88766/Do5pt0bSDh.lottie"
     style={{ width: "800px", height: "800px" }}
     autoplay
     loop
-  ></dotlottie-wc>
+  ></dotlottie-wc> */}
 </div>
 
 
